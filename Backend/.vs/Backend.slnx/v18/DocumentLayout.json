@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\source\\repos\\Pagos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B01B7FB-AE60-44E6-8492-EFF78CA71E4F}|Pagos\\Pagos.csproj|c:\\users\\usuario\\source\\repos\\pagos\\pagos\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2B01B7FB-AE60-44E6-8492-EFF78CA71E4F}|Pagos\\Pagos.csproj|solutionrelative:pagos\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A3A44AE-FA99-49DF-97D2-9F49001DB205}|Pedidos\\Pedidos.csproj|c:\\users\\usuario\\source\\repos\\pagos\\pedidos\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2A3A44AE-FA99-49DF-97D2-9F49001DB205}|Pedidos\\Pedidos.csproj|solutionrelative:pedidos\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2135AE40-E1E0-44A2-84A1-09D71B0A4B7F}|Usuarios\\Usuarios.csproj|c:\\users\\usuario\\source\\repos\\pagos\\usuarios\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2135AE40-E1E0-44A2-84A1-09D71B0A4B7F}|Usuarios\\Usuarios.csproj|solutionrelative:usuarios\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2135AE40-E1E0-44A2-84A1-09D71B0A4B7F}|Usuarios\\Usuarios.csproj|c:\\users\\usuario\\source\\repos\\pagos\\usuarios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2135AE40-E1E0-44A2-84A1-09D71B0A4B7F}|Usuarios\\Usuarios.csproj|solutionrelative:usuarios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A3A44AE-FA99-49DF-97D2-9F49001DB205}|Pedidos\\Pedidos.csproj|c:\\users\\usuario\\source\\repos\\pagos\\pedidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A3A44AE-FA99-49DF-97D2-9F49001DB205}|Pedidos\\Pedidos.csproj|solutionrelative:pedidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B01B7FB-AE60-44E6-8492-EFF78CA71E4F}|Pagos\\Pagos.csproj|c:\\users\\usuario\\source\\repos\\pagos\\pagos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B01B7FB-AE60-44E6-8492-EFF78CA71E4F}|Pagos\\Pagos.csproj|solutionrelative:pagos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Usuarios\\Dockerfile",
+              "RelativeDocumentMoniker": "Usuarios\\Dockerfile",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Usuarios\\Dockerfile",
+              "RelativeToolTip": "Usuarios\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-23T01:24:34.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Pedidos\\Dockerfile",
+              "RelativeDocumentMoniker": "Pedidos\\Dockerfile",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Pedidos\\Dockerfile",
+              "RelativeToolTip": "Pedidos\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-23T01:23:34.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Pagos\\Dockerfile",
+              "RelativeDocumentMoniker": "Pagos\\Dockerfile",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Pagos\\Dockerfile",
+              "RelativeToolTip": "Pagos\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-23T01:19:21.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Usuarios\\Program.cs",
+              "RelativeDocumentMoniker": "Usuarios\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Usuarios\\Program.cs",
+              "RelativeToolTip": "Usuarios\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T01:16:37.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Pedidos\\Program.cs",
+              "RelativeDocumentMoniker": "Pedidos\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Pedidos\\Program.cs",
+              "RelativeToolTip": "Pedidos\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T01:16:16.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Pagos\\Program.cs",
+              "RelativeDocumentMoniker": "Pagos\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\source\\repos\\Pagos\\Pagos\\Program.cs",
+              "RelativeToolTip": "Pagos\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T01:09:10.694Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

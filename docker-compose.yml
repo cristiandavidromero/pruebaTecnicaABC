@@ -1,0 +1,27 @@
+services:
+
+  usuarios:
+    build: ./Backend/Usuarios
+    ports:
+      - "5001:80"
+
+  pedidos:
+    build: ./Backend/Pedidos
+    ports:
+      - "5002:80"
+
+  pagos:
+    build: ./Backend/Pagos
+    ports:
+      - "5003:80"
+
+  mongo:
+    image: mongo
+    container_name: mongo
+    ports:
+      - "27017:27017"
+
+  frontend:
+    build: ./FrontEndAngular
+    ports:
+      - "4200:80"

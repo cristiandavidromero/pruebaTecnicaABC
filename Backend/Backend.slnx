@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Pagos/Pagos.csproj" />
+  <Project Path="Pedidos/Pedidos.csproj" />
+  <Project Path="Usuarios/Usuarios.csproj" />
+</Solution>
