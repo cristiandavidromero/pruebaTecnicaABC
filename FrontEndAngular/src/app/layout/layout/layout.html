@@ -1,0 +1,42 @@
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" [class.open]="sidebarOpen" [class.collapsed]="sidebarCollapsed">
+
+    <h2>ABC</h2>
+
+    <a routerLink="dashboard" (click)="sidebarOpen=false">Dashboard</a>
+    <a routerLink="api" (click)="sidebarOpen=false">API Data</a>
+
+    <a routerLink="usuarios" *ngIf="user?.role === 'ADMIN'">Usuarios</a>
+    <a routerLink="pagos" *ngIf="user?.role === 'ADMIN'">Pagos</a>
+
+  </aside>
+
+  <!-- OVERLAY MOBILE -->
+  <div class="overlay" *ngIf="sidebarOpen" (click)="toggleSidebar()"></div>
+
+  <!-- MAIN -->
+  <div class="main">
+
+    <header class="navbar">
+      <button class="menu-btn" (click)="toggleSidebar()">☰</button>
+
+      <div>
+
+        <button class="theme-btn" (click)="toggleTheme()">
+      🌙
+    </button>
+
+        <span>{{ user?.username }}</span>
+        <button class="btn-logout" (click)="logout()">Salir</button>
+      </div>
+    </header>
+
+    <main class="content">
+      <router-outlet></router-outlet>
+    </main>
+
+  </div>
+
+</div>

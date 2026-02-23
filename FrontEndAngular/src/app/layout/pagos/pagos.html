@@ -1,0 +1,25 @@
+
+<section class="pagos">
+<h2>Gestión de Pagos</h2>
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Usuario</th>
+      <th>Monto</th>
+      <th>Fecha</th>
+      <th>Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let pago of pagos">
+      <td>{{ pago.id }}</td>
+      <td>{{ pago.usuario }}</td>
+      <td>{{ pago.monto | currency:'USD' }}</td>
+      <td>{{ pago.fecha }}</td>
+      <td>{{ pago.estado }}</td>
+    </tr>
+  </tbody>
+</table>
+
+</section>
